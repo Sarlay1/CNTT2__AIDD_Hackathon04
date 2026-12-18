@@ -107,7 +107,7 @@ c3564c1 feat: complete backend loan workflows
 1581d6e chore: add unchanged starter kit
 
 git diff --stat 1581d6e HEAD
-14 files changed, 817 insertions(+), 9 deletions(-)
+15 files changed, 873 insertions(+), 24 deletions(-)
 
 git status
 clean (sau commit code; submission.md còn được commit ở bước bàn giao)
